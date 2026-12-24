@@ -1,4 +1,4 @@
-# Planning_PDDL_Flight Planning System
+# Planning PDDL Project - Flight Planning System
 
 ## Versione Italiana
 
