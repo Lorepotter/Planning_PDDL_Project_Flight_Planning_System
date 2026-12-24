@@ -17,6 +17,8 @@ Il problema è modellato in **PDDL** e risolto mediante il planner **ENHSP** for
 - **Insegnamento:** Sistemi Intelligenti
 - **Anno accademico:** 2025/2026
 - **Periodo:** Terzo Anno – Secondo Semestre
+- **Linguaggio:** PDDL (Planning Domain Definition Language)
+- **Ambiente di sviluppo:** Visual Studio Code
 
 ### Struttura della repository
 
@@ -179,6 +181,8 @@ The problem is modelled in **PDDL** and solved using the **ENHSP** planner suppl
 - **Course:** Intelligent Systems
 - **Academic year:** 2025/2026
 - **Period:** Third year – Second semester
+- **Language:** PDDL (Planning Domain Definition Language)
+- **Development environment:** Visual Studio Code
 
 ### Repository structure
 
