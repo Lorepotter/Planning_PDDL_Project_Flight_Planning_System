@@ -1,0 +1,24 @@
+# Java
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Planner output
+*.plan
+plan.txt
+*.out
+*.err
+*.json
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*~
