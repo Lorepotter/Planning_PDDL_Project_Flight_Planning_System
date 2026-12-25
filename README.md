@@ -2,7 +2,7 @@
 
 ## Versione Italiana
 
-### Sistemi Intelligenti – Pianificazione automatica in PDDL
+### Sistemi Intelligenti – Pianificazione Automatica in PDDL per Trovare una Sequenza di Voli
 
 ### Descrizione
 
@@ -166,7 +166,7 @@ I file PDDL sono stati organizzati in coppie Domain e Problem con nomi descritti
 
 ## English Version
 
-### Intelligent Systems – Automated Planning in PDDL
+### Intelligent Systems – Automated Planning in PDDL to Find a Sequence of Flights
 
 ### Description
 
