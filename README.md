@@ -148,7 +148,8 @@ Per risolvere un'altra istanza, utilizzare i corrispondenti file Domain e Proble
 
 La relazione di progetto riporta i seguenti valori di riferimento per le cinque istanze:
 
-| Istanza | Lunghezza piano | Tempo (ms) | Nodi espansi | Stati valutati | Dead ends | Distanza iniziale H-add |
+| Istanza | Lunghezza piano | Tempo (ms) | Nodi espansi | Stati valutati | Dead ends | Distanza iniziale 
+H-add |
 |---|---:|---:|---:|---:|---:|---:|
 | 01 | 5 | 5 | 6 | 6 | 5 | 14.0 |
 | 02 | 5 | 18 | 7 | 7 | 6 | 6.0 |
